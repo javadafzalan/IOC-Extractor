@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=9.2,<10
+responses>=0.26,<1
+ruff>=0.17,<1
