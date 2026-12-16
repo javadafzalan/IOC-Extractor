@@ -1,0 +1,6 @@
+anthropic>=2.22,<3
+pydantic>=2.14,<3
+python-dotenv>=1.2,<2
+requests>=2.34,<3
+tldextract>=5.1,<6
+typer>=0.29,<1
