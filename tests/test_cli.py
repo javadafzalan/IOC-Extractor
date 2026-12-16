@@ -10,7 +10,7 @@ from ioc_triage.cli import app
 
 ROOT = Path(__file__).resolve().parent.parent
 EML = str(ROOT / "samples" / "phishing.eml")
-LOG = str(ROOT / "samples" / "proxy.log")
+LOG = str(ROOT / "samples" / "proxy.txt")
 runner = CliRunner()
 
 
