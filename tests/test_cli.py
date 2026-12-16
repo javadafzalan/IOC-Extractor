@@ -1,5 +1,4 @@
 import json
-import runpy
 from pathlib import Path
 
 import pytest
@@ -73,6 +72,9 @@ def test_missing_file():
     assert "Cannot read" in result.stderr
 
 
-def test_sample_report_is_current():
-    script = runpy.run_path(str(ROOT / "scripts" / "build_samples.py"))
-    assert script["build"]() == (ROOT / "samples" / "sample_report.md").read_text()
+def test_sample_report_query_is_current(tmp_path):
+    kql = tmp_path / "hunt.kql"
+    args = ["analyze", EML, "--no-ai", "--ignore", "corp.example", "--kql-out", str(kql)]
+    assert runner.invoke(app, args).exit_code == 0
+    report = (ROOT / "samples" / "sample_report.md").read_text(encoding="utf-8")
+    assert kql.read_text(encoding="utf-8").strip() in report

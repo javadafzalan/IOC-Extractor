@@ -8,7 +8,7 @@ Paste in a phishing email or a log excerpt and get back a SOC report: every IOC 
 checked against threat intelligence, and triaged by Claude, with a Microsoft Sentinel query
 to hunt for the same indicators in your environment.
 
-**[See a sample report](samples/sample_report.md)** (example data)
+**[See a sample report](samples/sample_report.md)**, real output for a fictional phishing email
 
 ## What it does
 
